@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.ki-automatisieren/dach-hook-check",
+  "title": "DACH Shortform Hook- & Sprechbarkeits-Check",
+  "description": "Deterministischer Prüfer für deutschsprachige Reels-, TikTok- und YouTube-Shorts-Hooks (3-Sekunden-Regel, Sprechbarkeit, Anrede-Konsistenz, DACH-Referenz-Benchmarks aus 2.997 DE-Kurzvideos). 0 LLM, 0 Speicherung.",
+  "version": "0.1.0",
+  "websiteUrl": "https://studio.ki-automatisieren.de/hook-check",
+  "repository": {
+    "url": "https://github.com/TRW123123/dach-hook-check-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hook-mcp.ki-automatisieren.de/mcp"
+    }
+  ]
+}
